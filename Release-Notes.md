@@ -1,3 +1,6 @@
+## 1.5.1
+
+* Added RemoveUsers utility, for removing users from Code Center applications' teams.
 
 ## 1.5.0
 
