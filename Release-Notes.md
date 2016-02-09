@@ -1,3 +1,7 @@
+## 1.5.2
+
+* Snapshot: Takes advantage of Code Center's new ability to include vulnerability remediation metadata (target remediation date, actual remediation date, remediation comment) in the application clone operation, instead of copying that data over via separate SDK calls. This change significantly reduces the typical run time of the Snapshot utility.
+
 ## 1.5.1
 
 * Added RemoveUsers utility, for removing users from Code Center applications' teams.
