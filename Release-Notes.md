@@ -1,3 +1,7 @@
+## 1.5.4
+
+* Added option to also de-activate the user accounts of users removed from all applications.
+
 ## 1.5.3
 
 * Remediated theoretical vulnerabilities CVE-2014-0114 and CVE-2015-6420.
