@@ -1,6 +1,6 @@
 ## 1.5.4
 
-* Added option to also de-activate the user accounts of users removed from all applications.
+* RemoveUsers: Added option to also de-activate the user accounts of users removed from all applications.
 
 ## 1.5.3
 
