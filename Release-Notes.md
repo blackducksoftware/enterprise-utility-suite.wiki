@@ -1,3 +1,7 @@
+## 1.5.5
+
+* UserAccessExtractor: Restored this utility (which had been dropped in v1.3.4).
+
 ## 1.5.4
 
 * RemoveUsers: Added option to also de-activate the user accounts of users removed from all applications.
