@@ -1,0 +1,1 @@
+User Documentation (README files) are included in the deliverable (zip file), under the properties directory.
