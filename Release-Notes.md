@@ -1,3 +1,7 @@
+## 1.5.6
+
+* Replaced EProperties with Apache Commons Configuration.
+
 ## 1.5.5
 
 * UserAccessExtractor: Restored this utility (which had been dropped in v1.3.4).
